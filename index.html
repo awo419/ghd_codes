@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com;">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>GHDCODES | Senior Full Stack Developer</title>
+    <meta name="description"
+        content="Portfolio of GHDCODES, a Senior Full Stack Developer specializing in modern web technologies.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#hero" class="logo">GHDCODES<span style="color:var(--primary-accent)">.</span></a>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Work</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="mobile-menu-btn" style="display: none;">☰</div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero-content">
+            <span class="hero-subtitle">Hello, I'm GHDCODES</span>
+            <h1>I Build <span class="typing-text"></span></h1>
+            <p>Senior Full Stack Developer crafting high-performance, beautiful, and accessible web applications. I turn
+                complex problems into elegant concepts.</p>
+            <div class="cta-group">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Let's Talk</a>
+            </div>
+            <div class="scroll-indicator">
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2><span style="color:var(--secondary-accent)">01.</span> About Me</h2>
+            <div class="grid about-grid about-grid-layout">
+                <div class="about-text">
+                    <p>I'm <strong>GHDCODES</strong>, a passionate developer with a knack for creating immersive digital
+                        experiences. My journey began with a curiosity for how things work on the web, which quickly
+                        turned into a career obsession.</p>
+                    <p>I don't just write code; I solve problems. Whether it's optimizing a database query or crafting a
+                        pixel-perfect UI, I bring dedication and technical excellence to every project.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h3>5+</h3>
+                            <p>Years Exp.</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Projects</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>24/7</h3>
+                            <p>Support</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Decorative Code Block / Visual -->
+                <div class="code-visual card"
+                    style="font-family: monospace; font-size: 0.9rem; color: var(--secondary-accent);">
+                    &lt;Coder&gt;<br>
+                    &nbsp;&nbsp;Name: "GHDCODES";<br>
+                    &nbsp;&nbsp;Role: "Full Stack";<br>
+                    &nbsp;&nbsp;Status: "Available";<br>
+                    &lt;/Coder&gt;
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2><span style="color:var(--secondary-accent)">01.5.</span> Services</h2>
+            <div class="grid services-grid">
+                <div class="card service-card" data-tilt>
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3>Web Development</h3>
+                    <p>Building responsive, accessible, and performant web applications using modern frameworks like
+                        React, Next.js, and Vue.</p>
+                </div>
+                <div class="card service-card" data-tilt>
+                    <div class="service-icon"><i class="fas fa-server"></i></div>
+                    <h3>API Design</h3>
+                    <p>Architecting robust and scalable RESTful & GraphQL APIs with Node.js, Python, and cloud-native
+                        technologies.</p>
+                </div>
+                <div class="card service-card" data-tilt>
+                    <div class="service-icon"><i class="fas fa-tachometer-alt"></i></div>
+                    <h3>Performance</h3>
+                    <p>Optimizing existing applications for speed, SEO, and Core Web Vitals to ensure the best user
+                        experience.</p>
+                </div>
+                <div class="card service-card" data-tilt>
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Mobile First</h3>
+                    <p>Crafting interfaces that look and work perfectly on any device, from large desktop monitors to
+                        mobile phones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <div class="section-header"
+                style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: var(--spacing-xl);">
+                <h2 style="margin-bottom: 0;"><span style="color:var(--secondary-accent)">02.</span> Experience</h2>
+                <button id="resumeBtn" class="btn btn-outline small-btn"><i class="fas fa-download"></i> Resume</button>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="date">2023 - Present</div>
+                    <div class="content card">
+                        <h3>Senior Frontend Engineer</h3>
+                        <h4>TechCorp Inc.</h4>
+                        <p>Leading the frontend team in rebuilding the core product dashboard using Next.js and
+                            Micro-frontends.</p>
+                        <ul class="achievement-list">
+                            <li>Reduced initial load time by 40% through code-splitting and lazy loading.</li>
+                            <li>Implemented a comprehensive design system used across 5 different products.</li>
+                            <li>Mentored 3 junior developers and established code review best practices.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
+                            <span>GraphQL</span>
+                            <span>Jest</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="date">2021 - 2023</div>
+                    <div class="content card">
+                        <h3>Full Stack Developer</h3>
+                        <h4>Creative Agency</h4>
+                        <p>Developed award-winning marketing sites and e-commerce platforms for high-profile clients.
+                        </p>
+                        <ul class="achievement-list">
+                            <li>Built a headless CMS solution that streamlined content updates for clients by 50%.</li>
+                            <li>Integrated Stripe and PayPal payments for a global e-commerce client.</li>
+                            <li>Optimized assets and critical rendering path to achieve 95+ Google Lighthouse scores.
+                            </li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span>React</span>
+                            <span>Gatsby</span>
+                            <span>Shopify</span>
+                            <span>Framer Motion</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="date">2019 - 2021</div>
+                    <div class="content card">
+                        <h3>Junior Web Developer</h3>
+                        <h4>StartUp Hub</h4>
+                        <p>Collaborated with designers to implement responsive UIs and RESTful APIs.</p>
+                        <ul class="achievement-list">
+                            <li>Refactored legacy jQuery codebase to modern Vanilla JS and ES6 modules.</li>
+                            <li>Automated deployment workflows using GitHub Actions.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span>JavaScript</span>
+                            <span>HTML/SCSS</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2><span style="color:var(--secondary-accent)">03.</span> Featured Projects</h2>
+            <div class="projects-wrapper">
+
+                <!-- Project 1: Food Ordering -->
+                <article class="project-item">
+                    <div class="project-content">
+                        <span class="project-overline">Featured Project</span>
+                        <h3 class="project-title">Online Food Ordering Platform</h3>
+                        <div class="project-description card">
+                            <p>A comprehensive food ordering solution allowing
+                                customers to browse menus, customize
+                                orders, and track deliveries in real-time. Built for speed and reliability.</p>
+                        </div>
+                        <ul class="project-tech-list">
+                            <li>PHP</li>
+                            <li>MySQL</li>
+                            <li>Bootstrap</li>
+                            <li>HTML5</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" aria-label="View Source Code"><i class="fab fa-github"></i></a>
+                            <a href="#" aria-label="Visit Live Site"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-image card" data-tilt>
+                        <img src="images/food_ordering.png" alt="Online Food Ordering Platform Preview"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </article>
+
+                <!-- Project 2: TPI Educational -->
+                <article class="project-item inverted">
+                    <div class="project-content">
+                        <span class="project-overline">Featured Project</span>
+                        <h3 class="project-title">TPI Educational Website</h3>
+                        <div class="project-description card">
+                            <p>An educational platform designed to bridge the gap between students and resources.
+                                Features course management, student enrollment tracking, and interactive learning
+                                modules.</p>
+                        </div>
+                        <ul class="project-tech-list">
+                            <li>HTML5</li>
+                            <li>PHP</li>
+                            <li>SQL</li>
+                            <li>Node.js</li>
+                            <li>Bootstrap</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" aria-label="View Source Code"><i class="fab fa-github"></i></a>
+                            <a href="https://tpi.tngimpact.com" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit Live Site"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-image card" data-tilt>
+                        <img src="images/Tpiedu.png" alt="TPI Educational Website Preview"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </article>
+
+                <!-- Project 3: Tiana Hairline -->
+                <article class="project-item">
+                    <div class="project-content">
+                        <span class="project-overline">Featured Project</span>
+                        <h3 class="project-title">Tiana Hairline</h3>
+                        <div class="project-description card">
+                            <p>A fully automated e-commerce platform for bespoke hairline services and products.
+                                Seamlessly integrates booking automation with product sales.</p>
+                        </div>
+                        <ul class="project-tech-list">
+                            <li>Next.js</li>
+                            <li>React</li>
+                            <li>Tailwind CSS</li>
+                            <li>Node.js</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" aria-label="View Source Code"><i class="fab fa-github"></i></a>
+                            <a href="https://tiana-hairline.vercel.app/" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit Live Site"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-image card" data-tilt>
+                        <img src="images/tiana_hairline.png" alt="Tiana Hairline Website Preview"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <h2><span style="color:var(--secondary-accent)">04.</span> Testimonials</h2>
+            <div class="grid testimonial-grid">
+                <!-- Testimonial 1 -->
+                <article class="card testimonial-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="testimonial-text">"GHDCODES is a rare breed of developer who understands both the
+                        technical and business sides of a product. Their work on our e-commerce platform was
+                        instrumental to our launch."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SJ</div>
+                        <div class="author-info">
+                            <h4>Sarah Jenkins</h4>
+                            <span>CTO, TechStart</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- Testimonial 2 -->
+                <article class="card testimonial-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="testimonial-text">"Impeccable attention to detail. The dashboard they built for us is not
+                        only performant but a joy to use. Highly recommended for any complex frontend work."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-info">
+                            <h4>Mike Ross</h4>
+                            <span>Product Manager, DataCorp</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Writing / Blog Section -->
+    <section id="writing">
+        <div class="container">
+            <h2><span style="color:var(--secondary-accent)">05.</span> Writing</h2>
+            <div class="writing-list">
+                <!-- Article 1 -->
+                <a href="#" class="writing-item">
+                    <div class="writing-date">Oct 2025</div>
+                    <div class="writing-content">
+                        <h3>Optimizing React Performance in Large Scale Apps</h3>
+                        <div class="writing-meta">
+                            <span><i class="fas fa-clock"></i> 8 min read</span>
+                            <span><i class="fas fa-tag"></i> React</span>
+                        </div>
+                    </div>
+                    <div class="writing-arrow"><i class="fas fa-arrow-right"></i></div>
+                </a>
+                <!-- Article 2 -->
+                <a href="#" class="writing-item">
+                    <div class="writing-date">Sep 2025</div>
+                    <div class="writing-content">
+                        <h3>Building Accessible Web Components</h3>
+                        <div class="writing-meta">
+                            <span><i class="fas fa-clock"></i> 6 min read</span>
+                            <span><i class="fas fa-tag"></i> A11y</span>
+                        </div>
+                    </div>
+                    <div class="writing-arrow"><i class="fas fa-arrow-right"></i></div>
+                </a>
+                <!-- Article 3 -->
+                <a href="#" class="writing-item">
+                    <div class="writing-date">Aug 2025</div>
+                    <div class="writing-content">
+                        <h3>The Future of Micro-Frontends</h3>
+                        <div class="writing-meta">
+                            <span><i class="fas fa-clock"></i> 5 min read</span>
+                            <span><i class="fas fa-tag"></i> Architecture</span>
+                        </div>
+                    </div>
+                    <div class="writing-arrow"><i class="fas fa-arrow-right"></i></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2><span style="color:var(--secondary-accent)">06.</span> Technical Skills</h2>
+            <div class="grid skills-grid">
+                <!-- Frontend -->
+                <div class="card skill-card" data-tilt>
+                    <div class="icon-box"><i class="fab fa-html5"></i></div>
+                    <h3>HTML5 & CSS3</h3>
+                    <p>Semantic markup and modern layout techniques.</p>
+                </div>
+                <div class="card skill-card" data-tilt>
+                    <div class="icon-box"><i class="fab fa-js"></i></div>
+                    <h3>JavaScript (ES6+)</h3>
+                    <p>Modern JS, Async/Await, DOM manipulation.</p>
+                </div>
+                <div class="card skill-card" data-tilt>
+                    <div class="icon-box"><i class="fab fa-react"></i></div>
+                    <h3>React / Next.js</h3>
+                    <p>Component-based architecture and SSR.</p>
+                </div>
+                <div class="card skill-card" data-tilt>
+                    <div class="icon-box"><i class="fab fa-vuejs"></i></div>
+                    <h3>Vue.js</h3>
+                    <p>Reactive interfaces and state management.</p>
+                </div>
+
+                <!-- Backend -->
+                <div class="card skill-card" data-tilt>
+                    <div class="icon-box"><i class="fab fa-node"></i></div>
+                    <h3>Node.js</h3>
+                    <p>Scalable server-side applications.</p>
+                </div>
+                <div class="card skill-card" data-tilt>
+                    <div class="icon-box"><i class="fab fa-python"></i></div>
+                    <h3>Python</h3>
+                    <p>Data analysis and backend automation.</p>
+                </div>
+
+                <!-- Tools -->
+                <div class="card skill-card" data-tilt>
+                    <div class="icon-box"><i class="fab fa-git-alt"></i></div>
+                    <h3>Git & GitHub</h3>
+                    <p>Version control and collaboration.</p>
+                </div>
+                <div class="card skill-card" data-tilt>
+                    <div class="icon-box"><i class="fab fa-docker"></i></div>
+                    <h3>Docker</h3>
+                    <p>Containerization and deployment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section id="education">
+        <div class="container">
+            <h2><span style="color:var(--secondary-accent)">06.5.</span> Education & Certs</h2>
+            <div class="grid education-grid">
+                <div class="card education-card">
+                    <div class="edu-date">2015 - 2019</div>
+                    <h3>BS Computer Science</h3>
+                    <h4>University of Technology</h4>
+                    <p>Focus on Software Engineering and Artificial Intelligence. Graduated with Honors.</p>
+                </div>
+                <div class="card education-card">
+                    <div class="edu-date">2024</div>
+                    <h3>AWS Certified Solutions Architect</h3>
+                    <h4>Amazon Web Services</h4>
+                    <p>Validated expertise in designing distributed systems on AWS.</p>
+                </div>
+                <div class="card education-card">
+                    <div class="edu-date">2023</div>
+                    <h3>Meta Frontend Developer</h3>
+                    <h4>Coursera / Meta</h4>
+                    <p>Professional certificate covering Advanced React, UX/UI, and Backend Integration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2><span style="color:var(--secondary-accent)">07.</span> Get In Touch</h2>
+            <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
+                Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+
+            <div class="social-links">
+                <a href="#" class="social-icon" aria-label="GitHub" rel="noopener noreferrer"><i
+                        class="fab fa-github"></i></a>
+                <a href="#" class="social-icon" aria-label="LinkedIn" rel="noopener noreferrer"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-icon" aria-label="Twitter" rel="noopener noreferrer"><i
+                        class="fab fa-twitter"></i></a>
+                <a href="mailto:victorawolola307@gmail.com" class="social-icon" aria-label="Email"><i
+                        class="fas fa-envelope"></i></a>
+                <a href="tel:+2348100253988" class="social-icon" aria-label="Phone"><i class="fas fa-phone"></i></a>
+            </div>
+
+            <div class="contact-form-container card">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required
+                            placeholder="Your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+            </div>
+
+            <footer class="main-footer">
+                <p>&copy; <span id="year"></span> GHDCODES. Crafted with code & <i class="fas fa-heart"
+                        style="color:var(--primary-accent)"></i>.</p>
+            </footer>
+        </div>
+    </section>
+
+    <!-- Theme Switcher -->
+    <div class="theme-switcher">
+        <button class="theme-toggle-btn" aria-label="Toggle Theme Settings">
+            <i class="fas fa-cog fa-spin"></i>
+        </button>
+        <div class="theme-options">
+            <h4>Select Accent Color</h4>
+            <div class="color-options">
+                <button class="color-btn" data-color="#6C63FF" style="background-color: #6C63FF;"
+                    aria-label="Purple Theme" title="Purple Theme"></button>
+                <button class="color-btn" data-color="#FF6B6B" style="background-color: #FF6B6B;" aria-label="Red Theme"
+                    title="Red Theme"></button>
+                <button class="color-btn" data-color="#48dbfb" style="background-color: #48dbfb;"
+                    aria-label="Blue Theme" title="Blue Theme"></button>
+                <button class="color-btn" data-color="#1dd1a1" style="background-color: #1dd1a1;"
+                    aria-label="Green Theme" title="Green Theme"></button>
+                <button class="color-btn" data-color="#feca57" style="background-color: #feca57;"
+                    aria-label="Yellow Theme" title="Yellow Theme"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modalImage" alt="Project Preview">
+        <div id="caption"></div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
